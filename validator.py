@@ -1,4 +1,4 @@
-def validate_row(row)
+def validate_row(row):
   return bool(row.get("id)) and float(row.get("amount", 0)) > 0 
 
 if __name__ == "__main__":
